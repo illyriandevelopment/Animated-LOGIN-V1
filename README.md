@@ -1,3 +1,8 @@
+<img width="1916" height="894" alt="image" src="https://github.com/user-attachments/assets/7602742d-3bbe-4b6c-9806-177e4f1a9818" />
+
+
+
+
 🔴 BLOOD MOON: Modern Gaming Auth UI
 A high-performance, neon-red login and signup interface designed for esports platforms and gaming applications.
 
